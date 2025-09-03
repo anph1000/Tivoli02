@@ -5,4 +5,8 @@ public class TivoliRideTest {
         HightReq();
 
     }
+    Scanner input = new Scanner(System.in);
+
+    System.out.print("Enter your hight");
+
 }

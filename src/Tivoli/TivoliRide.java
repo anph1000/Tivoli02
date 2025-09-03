@@ -4,7 +4,9 @@ public class TivoliRide {
     private int Hight;
 
     public int(Hight)
-        this.Hight = Hight
+        this.Hight = Hight;
+
+
 
     }
 }
